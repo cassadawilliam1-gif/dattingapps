@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sofia's Gallery - Match.Me</title>
+    <style>
+        :root { --primary-color: #ff4757; --bg-color: #1e272e; --text-light: #ffffff; }
+        body { background-color: var(--bg-color); color: var(--text-light); font-family: 'Segoe UI', sans-serif; margin: 0; padding: 20px; }
+        .container { max-width: 1200px; margin: 0 auto; }
+        header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px; padding-bottom: 10px; border-bottom: 2px solid var(--primary-color); }
+        .back-btn { color: white; text-decoration: none; background: var(--primary-color); padding: 8px 15px; border-radius: 5px; font-weight: bold; }
+        .main-layout { display: grid; grid-template-columns: 160px 1fr 160px; gap: 20px; align-items: start; }
+        .gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 15px; }
+        .gallery-item { width: 100%; height: 250px; background: #2f3542; border-radius: 10px; overflow: hidden; cursor: pointer; transition: 0.3s; border: 2px solid transparent; }
+        .gallery-item:hover { border-color: var(--primary-color); transform: scale(1.02); }
+        .gallery-item img { width: 100%; height: 100%; object-fit: cover; }
+        .ad-placeholder { background: #2f3542; border: 1px dashed #57606f; display: flex; align-items: center; justify-content: center; color: #747d8c; text-align: center; font-size: 0.8rem; }
+        .ad-banner { height: 90px; margin: 20px 0; width: 100%; }
+        .ad-sidebar { height: 600px; width: 160px; position: sticky; top: 20px; }
+        @media (max-width: 1024px) { .main-layout { grid-template-columns: 1fr; } .ad-sidebar { display: none; } }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Sofia's Photos</h1>
+            <a href="../index.html" class="back-btn">← Back</a>
+        </header>
+        <div class="ad-placeholder ad-banner">GALLERY TOP AD (728x90)</div>
+        <div class="main-layout">
+            <aside><div class="ad-placeholder ad-sidebar">LEFT AD (160x600)</div></aside>
+            <div class="gallery-grid">
+                <div class="gallery-item"><img src="../images/🌈@LEAKSOFHEAVENHUB ON TELEGRAM🦄💦 - 78.jpeg" alt="Sofia Photo 1"></div>
+                <div class="gallery-item"><img src="../images/🌈@LEAKSOFHEAVENHUB ON TELEGRAM🦄💦 - 79.jpeg" alt="Sofia Photo 2"></div>
+                <div class="gallery-item"><img src="../images/🌈@LEAKSOFHEAVENHUB ON TELEGRAM🦄💦 - 80.jpeg" alt="Sofia Photo 3"></div>
+                <div class="gallery-item"><img src="../images/🌈@LEAKSOFHEAVENHUB ON TELEGRAM🦄💦 - 81.jpeg" alt="Sofia Photo 4"></div>
+                <div class="gallery-item"><img src="../images/🌈@LEAKSOFHEAVENHUB ON TELEGRAM🦄💦 - 82.jpeg" alt="Sofia Photo 5"></div>
+                <div class="gallery-item"><img src="../images/🌈@LEAKSOFHEAVENHUB ON TELEGRAM🦄💦 - 83.jpeg" alt="Sofia Photo 6"></div>
+            </div>
+            <aside><div class="ad-placeholder ad-sidebar">RIGHT AD (160x600)</div></aside>
+        </div>
+        <div class="ad-placeholder ad-banner">GALLERY BOTTOM AD (728x90)</div>
+    </div>
+</body>
+</html>
+
+
+
+
